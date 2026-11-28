@@ -1,0 +1,15 @@
+# =========================================================================
+# VN MEDIA — Netlify Redirects & API Proxy Configuration
+# =========================================================================
+# 1. API Reverse Proxy: Forwards all frontend /api calls to Render backend
+# INSTRUCTION: Once your backend is deployed on Render, replace the placeholder
+# "https://YOUR-RENDER-BACKEND-URL.onrender.com" with your live Render backend URL.
+/api/*  https://YOUR-RENDER-BACKEND-URL.onrender.com/api/:splat  200!
+
+# 2. Dynamic Asset Proxy (Thumbnails, Payment QR, etc.)
+/payment/*  https://YOUR-RENDER-BACKEND-URL.onrender.com/payment/:splat  200!
+/thumbnails/*  https://YOUR-RENDER-BACKEND-URL.onrender.com/thumbnails/:splat  200!
+
+# 3. Single Page Application (SPA) Client-Side Route Fallback
+# Ensures refreshing /admin or direct URL access loads the React application
+/*  /index.html  200

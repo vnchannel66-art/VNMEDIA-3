@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F4F1EA;
+    color: #252522;
+  }
+  
+  body {
+    background-color: #F4F1EA;
+    color: #252522;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #A58B64;
+    color: #FFFFFF;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E9E4DA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #B3B0A6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #77746D;
+}
+
+/* Editorial aesthetic styling helpers */
+.editorial-border {
+  border-color: #DDD8CD;
+}
+
+.editorial-card {
+  background-color: #E9E4DA;
+  border: 1px solid #DDD8CD;
+}
+
+.editorial-tag {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #77746D;
+}
+
+.subtle-line {
+  height: 1px;
+  background-color: #DDD8CD;
+  width: 100%;
+}
